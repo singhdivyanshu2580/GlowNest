@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" fill="none">
+  <rect width="320" height="320" rx="20" fill="#FAF4EA"/>
+  <circle cx="160" cy="158" r="106" fill="#EADBC6" opacity="0.45"/>
+  <ellipse cx="160" cy="264" rx="68" ry="11" fill="#4B3B2F" opacity="0.1"/>
+  
+  <path d="M160 66V84M144 66H188C192 66 195 69 195 73V74H144V66Z" stroke="#4B3B2F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="#D5B895"/>
+  <rect x="142" y="84" width="36" height="16" rx="4" fill="#EFE3D0" stroke="#4B3B2F" stroke-width="2.5"/>
+  <path d="M114 118C114 108.059 122.059 100 132 100H188C197.941 100 206 108.059 206 118V242C206 250.837 198.837 258 190 258H130C121.163 258 114 250.837 114 242V118Z" fill="#FFFDF9" stroke="#4B3B2F" stroke-width="2.5"/>
+  <rect x="124" y="130" width="72" height="106" rx="10" fill="#F7EBDD"/>
+
+  <text x="160" y="182" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="2.2" fill="#4B3B2F">GLOW</text>
+  <text x="160" y="198" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="10" font-weight="600" letter-spacing="1.8" fill="#4B3B2F" opacity="0.72">FACE</text>
+</svg>

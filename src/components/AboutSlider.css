@@ -1,0 +1,249 @@
+.about-section {
+  background-color: var(--bg-lavender-subtle);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.about-header-row {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2.75rem;
+}
+
+@media (min-width: 768px) {
+  .about-header-row {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+}
+
+.section-eyebrow {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--primary);
+  margin-bottom: 0.4rem;
+}
+
+/* Slider Tabs / Selectors */
+.slider-tabs {
+  display: inline-flex;
+  background-color: var(--bg-card);
+  padding: 0.35rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  gap: 0.25rem;
+  align-self: flex-start;
+}
+
+.slider-tab-btn {
+  padding: 0.55rem 1.15rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  border-radius: var(--radius-sm);
+  transition: all 0.18s ease;
+}
+
+.slider-tab-btn:hover {
+  color: var(--text-main);
+}
+
+.slider-tab-btn.is-active {
+  background-color: var(--primary-light);
+  color: var(--primary);
+}
+
+/* Viewport & Slide Panels */
+.slider-viewport {
+  position: relative;
+  width: 100%;
+  min-height: 480px;
+}
+
+.slide-panel {
+  display: none;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.slide-panel.is-active {
+  display: block;
+  opacity: 1;
+}
+
+.slide-content-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+  align-items: center;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+}
+
+@media (min-width: 900px) {
+  .slide-content-grid {
+    grid-template-columns: 1fr 1fr;
+    padding: 3rem 3.5rem;
+    gap: 3.5rem;
+  }
+}
+
+/* Text Column */
+.slide-text-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.slide-heading {
+  font-size: clamp(1.6rem, 2.8vw, 2.15rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text-main);
+  margin-bottom: 1.15rem;
+}
+
+.slide-copy,
+.slide-lead {
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+
+/* Highlights List (Slide 1) */
+.slide-highlights-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+.slide-highlight-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+  color: var(--text-main);
+  line-height: 1.5;
+}
+
+.bullet-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--primary);
+  margin-top: 0.45rem;
+  flex-shrink: 0;
+}
+
+/* Steps List (Slide 2: How GlowNest Works) */
+.steps-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.step-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 0.95rem 1.15rem;
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  transition: border-color 0.18s ease;
+}
+
+.step-card:hover {
+  border-color: var(--border-hover);
+}
+
+.step-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-full);
+  background-color: var(--primary-light);
+  color: var(--primary);
+  font-size: 0.85rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.step-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.step-title {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.step-desc {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+/* Image Column */
+.slide-image-frame {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background-color: var(--bg-lavender);
+}
+
+.slide-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Bottom Controls */
+.slider-bottom-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1.75rem;
+}
+
+.slide-dots-indicator {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.slide-dot {
+  width: 28px;
+  height: 6px;
+  border-radius: var(--radius-full);
+  background-color: var(--border);
+  transition: all 0.2s ease;
+}
+
+.slide-dot.is-active {
+  background-color: var(--primary);
+  width: 44px;
+}
+
+.slider-arrows {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}

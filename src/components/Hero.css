@@ -1,0 +1,133 @@
+.hero-section {
+  padding-top: 4.5rem;
+  padding-bottom: 5.5rem;
+  background-color: var(--bg-page);
+  position: relative;
+}
+
+@media (min-width: 992px) {
+  .hero-section {
+    padding-top: 6rem;
+    padding-bottom: 7rem;
+  }
+}
+
+.hero-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Headline Area */
+.hero-text-block {
+  text-align: center;
+  max-width: 860px;
+  margin-bottom: 3.5rem;
+}
+
+.hero-headline {
+  font-size: clamp(2.35rem, 5.2vw, 3.85rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--text-main);
+  line-height: 1.15;
+  margin-bottom: 1.25rem;
+}
+
+.hero-subtext {
+  font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+  color: var(--text-muted);
+  max-width: 660px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Visual Grid: 3 Personal-Care Disciplines */
+.hero-visual-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+@media (min-width: 640px) {
+  .hero-visual-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 960px) {
+  .hero-visual-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.75rem;
+  }
+}
+
+.hero-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-card:hover {
+  border-color: var(--border-hover);
+  box-shadow: var(--shadow-sm);
+  transform: translateY(-2px);
+}
+
+.hero-image-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: var(--bg-lavender);
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.hero-card:hover .hero-image {
+  transform: scale(1.02);
+}
+
+.image-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-lavender);
+  color: var(--text-subtle);
+  font-size: 0.85rem;
+}
+
+.image-fallback::after {
+  content: "Personal Care Preview";
+  font-weight: 500;
+}
+
+.hero-card-meta {
+  padding: 1.25rem 1.35rem 1.45rem 1.35rem;
+  background-color: var(--bg-card);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.hero-card-title {
+  font-size: 1.18rem;
+  font-weight: 600;
+  color: var(--text-main);
+  letter-spacing: -0.01em;
+}
+
+.hero-card-subtitle {
+  font-size: 0.88rem;
+  color: var(--text-subtle);
+}

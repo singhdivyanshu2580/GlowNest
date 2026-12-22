@@ -1,0 +1,369 @@
+/* ==========================================================================
+   GlowNest My Profile & Multi-Step Questionnaire Styles
+   ========================================================================== */
+
+.profile-container {
+  padding-top: 2.25rem;
+  max-width: 920px;
+}
+
+.profile-page-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.75rem;
+}
+
+.profile-page-title {
+  font-size: clamp(1.65rem, 2.8vw, 2.2rem);
+  letter-spacing: -0.025em;
+}
+
+.profile-page-subtitle {
+  font-size: 0.96rem;
+  color: var(--text-muted);
+  margin-top: 0.35rem;
+}
+
+/* Profile Summary Cards */
+.profile-summary-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+@media (min-width: 720px) {
+  .profile-summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.profile-summary-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.35rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.profile-summary-card.is-wide {
+  grid-column: 1 / -1;
+}
+
+.profile-summary-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 0.65rem;
+}
+
+.profile-summary-card-title {
+  font-size: 1.04rem;
+  font-weight: 700;
+}
+
+.profile-kv-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.profile-kv-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.profile-kv-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-subtle);
+}
+
+.profile-kv-value {
+  font-size: 0.92rem;
+  color: var(--text-main);
+  font-weight: 500;
+}
+
+/* Questionnaire Shell */
+.questionnaire-shell {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 1.65rem 1.35rem;
+  box-shadow: var(--shadow-sm);
+}
+
+@media (min-width: 720px) {
+  .questionnaire-shell {
+    padding: 2.25rem 2.5rem;
+  }
+}
+
+.questionnaire-progress-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-bottom: 1.75rem;
+  padding-bottom: 1.35rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.questionnaire-step-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.questionnaire-step-badge {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--primary);
+  background-color: var(--primary-light);
+  padding: 0.3rem 0.75rem;
+  border-radius: var(--radius-full);
+}
+
+.questionnaire-step-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.questionnaire-step-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  font-size: 0.76rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-lavender);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  transition: all 0.15s ease;
+}
+
+.questionnaire-step-dot.is-current {
+  background-color: var(--primary);
+  color: var(--text-inverse);
+  border-color: var(--primary);
+}
+
+.questionnaire-step-dot.is-visited {
+  background-color: var(--primary-light);
+  color: var(--primary);
+  border-color: #cfc3ff;
+}
+
+.questionnaire-step-title {
+  font-size: 1.4rem;
+  margin-bottom: 0.25rem;
+}
+
+.questionnaire-step-desc {
+  font-size: 0.94rem;
+  color: var(--text-muted);
+}
+
+.questionnaire-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.q-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.q-label {
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.q-helper {
+  font-size: 0.82rem;
+  color: var(--text-subtle);
+}
+
+.q-input-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .q-input-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.q-input,
+.q-textarea {
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  font-family: var(--font-sans);
+  font-size: 0.94rem;
+  color: var(--text-main);
+  background-color: var(--bg-page);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.q-input:focus,
+.q-textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-focus);
+}
+
+.q-input[readonly] {
+  background-color: var(--bg-subtle);
+  color: var(--text-muted);
+  cursor: not-allowed;
+}
+
+/* Selectable Option Cards & Pills */
+.q-options-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 0.65rem;
+}
+
+.q-chips-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.q-option-card {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.72rem 0.9rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background-color: var(--bg-subtle);
+  color: var(--text-main);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.q-option-card:hover {
+  border-color: var(--border-hover);
+  background-color: var(--bg-lavender);
+}
+
+.q-option-card.is-selected {
+  background-color: var(--primary-light);
+  border-color: var(--primary);
+  color: var(--primary-active);
+  font-weight: 600;
+}
+
+.q-chip {
+  padding: 0.48rem 0.85rem;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border);
+  background-color: var(--bg-subtle);
+  color: var(--text-main);
+  font-size: 0.86rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.q-chip:hover {
+  border-color: var(--border-hover);
+  background-color: var(--bg-lavender);
+}
+
+.q-chip.is-selected {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: var(--text-inverse);
+  font-weight: 600;
+}
+
+.q-disclaimer-box {
+  background-color: var(--bg-lavender);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 0.95rem 1.1rem;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.q-review-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.q-review-item {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.15rem;
+  background-color: var(--bg-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.q-review-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.q-review-edit-btn {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--primary);
+  padding: 0.2rem 0.45rem;
+  border-radius: var(--radius-xs);
+}
+
+.q-review-edit-btn:hover {
+  background-color: var(--primary-light);
+}
+
+.questionnaire-actions {
+  margin-top: 2rem;
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.questionnaire-actions-right {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-left: auto;
+}
